@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pixel Crown Studios | Every Pixel. Every Move. A Legacy.</title>
+<meta property="og:title" content="Pixel Crown Studios">
+<meta property="og:description" content="Independent creative technology and game development studio.">
+<meta property="og:type" content="website">
+<meta name="description" content="Pixel Crown Studios is an independent creative technology and game development studio.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Inter:wght@400;500&amp;family=Space+Grotesk:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="dust"></canvas>
+<div id="intro"><canvas id="introCv"></canvas><div id="introT"><img src="assets/logo-wordmark.png" alt="Pixel Crown Studios"></div><button id="skip">Skip intro</button></div>
+
+<nav aria-label="Main"><a href="#top" class="lg"><img src="assets/logo-crown.png" alt="Pixel Crown Studios logo"><canvas id="navCv" class="ncv" role="img" aria-label="Pixel Crown Studios"></canvas></a><div class="links" id="nl"><a href="#top" data-k="top">Home</a><a href="#projects" data-k="projects">Projects</a><a href="#services" data-k="services">Services</a><a href="#merch" data-k="merch">Merchandise</a><a href="#about-us" data-k="about-us">About Us</a><a href="#careers" data-k="careers">Careers</a><a href="#contact" data-k="contact">Contact</a></div><div class="ncart"><button id="cartBtn" aria-label="Open cart">Cart <span id="cc">0</span></button><div class="nt"></div><button id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nl"><i></i><i></i><i></i></button></div></nav>
+
+<section class="hero" id="top">
+<div id="heroText">
+<img class="heroLogo" src="assets/logo-full.png" alt="Pixel Crown Studios">
+<h1>CREATING DIGITAL EXPERIENCES. <span>BUILDING FUTURE LEGACIES.</span></h1>
+<p>An independent creative technology and game development studio crafting innovative digital experiences, games, software and technology-driven products.</p>
+<div class="btns"><a class="btn p" href="#projects">Explore Our Work<span class="ar"> →</span></a><a class="btn" href="#about-us">About Us</a></div>
+</div>
+<canvas id="heroCv" aria-label="Rotating golden pixel crown"></canvas>
+</section>
+<div class="mq" aria-hidden="true"><div>GAMES<i>♛</i>AI APPLICATIONS<i>♛</i>SOFTWARE<i>♛</i>CREATIVE TECHNOLOGY<i>♛</i>EXPERIMENTS<i>♛</i>GAMES<i>♛</i>AI APPLICATIONS<i>♛</i>SOFTWARE<i>♛</i>CREATIVE TECHNOLOGY<i>♛</i>EXPERIMENTS<i>♛</i></div></div>
+
+<section id="projects" class="rv">
+<div class="cin">FEATURED PROJECTS</div><h2>Our work.</h2>
+<div class="card proj">
+<div class="thumb" role="img" aria-label="Celestial Chess key art" style="background:url(assets/celestial-chess.jpg) center/cover no-repeat;font-size:0"></div>
+<div class="body"><span class="tag">Games</span><span class="tag">In development</span>
+<h3>Celestial Chess</h3>
+<p>Our first showcase project. Details, media and release information will be added by the team through the admin dashboard.</p>
+<div class="btns"><a class="btn" href="#projects">View Project</a></div></div>
+</div>
+<div class="card proj alt">
+<div class="thumb" role="img" aria-label="MAATI first look poster" style="background:url(assets/maati.jpg) center/cover no-repeat;font-size:0"></div>
+<div class="body"><span class="tag">Game</span><span class="tag">In development</span>
+<h3>MAATI</h3>
+<p><em>Your land. Your fight. Your legacy.</em></p>
+<p>A story of land, loyalty and resistance. More details will be shared by the team soon.</p>
+<div class="btns"><a class="btn" href="#projects">View Project</a></div></div>
+</div>
+</section>
+
+<section id="services" class="rv">
+<div class="cin">SERVICES</div><h2>Our Services</h2>
+<div class="grid"><div class="card"><h3>Game Development</h3><p>Original games with a gaming-first mindset.</p></div><div class="card"><h3>AI &amp; Machine Learning</h3><p>Applications that learn, assist and adapt.</p></div><div class="card"><h3>Software Development</h3><p>Reliable, maintainable software products.</p></div><div class="card"><h3>Web Application Development</h3><p>Fast, secure web applications built to scale.</p></div><div class="card"><h3>UI/UX Design</h3><p>Interfaces designed to feel premium and effortless.</p></div><div class="card"><h3>Creative Technology</h3><p>Interactive and immersive experiences.</p></div><div class="card"><h3>Digital Product Development</h3><p>From concept to launch, end to end.</p></div></div>
+</section>
+
+<section id="process" class="rv">
+<div class="cin">OUR DEVELOPMENT PHILOSOPHY</div><h2>From idea to launch.</h2>
+<div class="grid steps"><div class="card"><h3>Concept</h3><p>We start with an idea and shape it into a clear direction.</p></div><div class="card"><h3>Prototype</h3><p>We build early versions quickly to test what works.</p></div><div class="card"><h3>Build</h3><p>Engineering, design and art come together in production.</p></div><div class="card"><h3>Launch</h3><p>We release, listen and keep improving.</p></div></div>
+</section>
+
+<section class="vision rv" id="vision"><q>Every Pixel. Every Move. <em>A Legacy.</em></q></section>
+
+<section id="careers" class="rv">
+<div class="cin">CAREERS</div><h2>Build the future with us.</h2>
+<p class="cp">We are always interested in creative and technical people who share our passion for games and technology.</p>
+<div class="grid cg"><div class="card"><h3>Open Positions</h3><p>No positions are listed right now. Send us your details below and we will keep them in mind.</p></div><div class="card"><h3>Internships</h3><p>Interested in an internship? Apply below and tell us what you would like to work on.</p></div></div>
+<form id="cf" novalidate><div class="row"><input name="cname" placeholder="Full name" autocomplete="name"><input name="cemail" type="email" placeholder="Email address" autocomplete="email"></div><div class="row"><input name="cphone" placeholder="Phone (optional)"><select name="cint"><option>Open position</option><option>Internship</option><option>General application</option></select></div><label class="fl">Resume (PDF, DOC or DOCX, up to 5 MB)<input name="cresume" type="file" accept=".pdf,.doc,.docx"></label><textarea name="cmsg" rows="3" placeholder="Tell us about yourself"></textarea><div class="err" id="cerr"></div><button class="btn p" type="submit">Apply</button></form>
+<div id="cok" class="ok" hidden></div>
+</section>
+
+<section id="contact" class="rv">
+<div style="text-align:center"><div class="cin">CONTACT</div><h2>LET’S BUILD SOMETHING EXTRAORDINARY.</h2></div>
+<form id="f" novalidate="">
+<div class="row"><div><input name="name" placeholder="Full name"><div class="err"></div></div><div><input name="email" type="email" placeholder="Email address"><div class="err"></div></div></div>
+<div class="row"><div><input name="phone" placeholder="Phone (optional)"></div><div><select name="cat"><option>Business enquiry</option><option>Project collaboration</option><option>Partnership</option><option>General enquiry</option><option>Other</option></select></div></div>
+<div><input name="subject" placeholder="Subject"><div class="err"></div></div>
+<div><textarea name="message" rows="5" placeholder="Message"></textarea><div class="err"></div></div>
+<button class="btn p" type="submit">Send Enquiry</button>
+</form>
+<div id="ok" class="ok" hidden="" style="max-width:640px;margin:auto"></div>
+<div class="note" style="text-align:center">Prototype: validation works, but enquiries are not stored until the Supabase backend is connected.</div>
+</section>
+
+<div id="aboutPage" class="view">
+<canvas id="aCv" class="hcv" aria-label="Rotating pixel crown"></canvas>
+<div class="cin">ABOUT US</div><h2>About Pixel Crown Studios</h2>
+<p class="lead">Pixel Crown Studios is an independent creative technology and game development studio focused on creating innovative digital experiences, games, software and technology-driven products.</p>
+<div class="grid"><div class="card"><h3>Our Story</h3><p>Pixel Crown Studios is an independent studio built on a love of games and technology. Our full story will be shared here soon.</p></div><div class="card"><h3>Who We Are</h3><p>We are a team that combines creativity, technology and design to build digital experiences and products.</p></div><div class="card"><h3>Our Mission</h3><p>To develop exceptional games, intelligent applications and innovative digital products by combining engineering, design and imagination.</p></div><div class="card"><h3>Our Vision</h3><p>To create meaningful digital experiences through technology, creativity and innovation, building products that inspire people and make a lasting impact.</p></div><div class="card"><h3>Our Innovation</h3><p>Our innovation is driven by creativity, technology, and a passion for building something extraordinary.</p></div><div class="card"><h3>Our Commitment</h3><p>Our commitment reflects our dedication to delivering high-quality work, maintaining trust, and creating meaningful solutions.</p></div><div class="card"><h3>Our Future Goals</h3><p>Our goals represent our vision for growth, innovation, and excellence. We aim to combine creativity, advanced technology, and engineering expertise to develop meaningful solutions.</p></div></div>
+<div id="team">
+<div class="cin">LEADERSHIP</div><h2>The people behind the crown.</h2>
+<div class="grid">
+<div class="card"><div class="av logo"><svg viewBox="0 0 100 100" aria-label="Founder and CEO emblem"><defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5D477"></stop><stop offset="1" stop-color="#B8841F"></stop></linearGradient><linearGradient id="g5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6414"></stop><stop offset="1" stop-color="#4a3508"></stop></linearGradient><polygon id="ceoStar" points="0,-6 1.47,-2.02 5.71,-1.85 2.38,0.77 3.53,4.85 0,2.5 -3.53,4.85 -2.38,0.77 -5.71,-1.85 -1.47,-2.02"></polygon></defs><g fill="url(#g4)"><use href="#ceoStar" transform="translate(13 37) scale(1.1)"></use><use href="#ceoStar" transform="translate(29 23) scale(1.1)"></use><use href="#ceoStar" transform="translate(50 15) scale(1.25)"></use><use href="#ceoStar" transform="translate(71 23) scale(1.1)"></use><use href="#ceoStar" transform="translate(87 37) scale(1.1)"></use></g><path fill="url(#g4)" d="M50 31 18 49v40h32Z"></path><path fill="url(#g5)" d="M50 31 82 49v40H50Z"></path><path fill="#fff4cf" d="M31 89V79q0-8 11-12l8 13 8-13q11 4 11 12v10Z"></path><path fill="#4a3508" d="m47 70 3 11 3-11-3-3Z"></path><ellipse cx="50" cy="54" rx="9.5" ry="12.5" fill="#fff4cf"></ellipse></svg></div><div class="role">Founder &amp; CEO</div><h3>SHAHRUKH</h3><p>Responsible for company vision, strategic direction, product development and overall leadership.</p></div>
+<div class="card"><div class="av logo"><svg viewBox="0 10 100 100" aria-label="Co-Founder and COO emblem"><defs><linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5D477"></stop><stop offset="1" stop-color="#B8841F"></stop></linearGradient><linearGradient id="g7" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a6414"></stop><stop offset="1" stop-color="#4a3508"></stop></linearGradient></defs><path fill="url(#g6)" d="M50 31 18 49v40h32Z"></path><path fill="url(#g7)" d="M50 31 82 49v40H50Z"></path><path fill="#fff4cf" d="M31 89V79q0-8 11-12l8 13 8-13q11 4 11 12v10Z"></path><path fill="#4a3508" d="m47 70 3 11 3-11-3-3Z"></path><ellipse cx="50" cy="54" rx="9.5" ry="12.5" fill="#fff4cf"></ellipse></svg></div><div class="role">Co-Founder &amp; COO</div><h3>SHAHAB</h3><p>Responsible for operational management, coordination and execution of company activities.</p></div>
+<div class="card"><div class="av logo"><svg viewBox="0 0 100 100" aria-label="Marketing &amp; Media Head emblem"><defs><linearGradient id="g8" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F5D477"></stop><stop offset="1" stop-color="#B8841F"></stop></linearGradient><linearGradient id="g9" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4cf"></stop><stop offset="1" stop-color="#D6A43B"></stop></linearGradient></defs><path fill="url(#g8)" d="M35 32Q31 14 47 10Q60 5 67 16Q69 21 66 29L62 24Q52 21 44 26L40 35Z"></path><path fill="url(#g8)" d="M14 64Q14 55 27 51L42 46 50 53 58 46 73 51Q86 55 86 64V84Q86 91 78 91H22Q14 91 14 84Z"></path><path fill="#0f0c05" d="M42 46 50 62 58 46 50 53Z"></path><path fill="url(#g8)" d="M48 54H52L54 74 50 79 46 74Z"></path><g stroke="#0f0c05" stroke-width="3" stroke-linejoin="round"><path fill="url(#g9)" d="M52 66H64L80 59V87L64 80H52Z"></path><path fill="url(#g9)" d="M56 80H63V92H56Z"></path><rect x="83" y="57" width="5" height="32" rx="2.5" fill="url(#g9)"></rect></g><g fill="#0f0c05"><circle cx="60" cy="73" r="2.3"></circle><circle cx="67" cy="73" r="2.3"></circle><circle cx="74" cy="73" r="2.3"></circle></g></svg></div><div class="role">Marketing &amp; Media Head</div><h3>FAHAD</h3><p>Responsible for media strategy, marketing, brand communication and promotional activities.</p></div>
+</div>
+
+</div>
+</div>
+
+<div id="merchPage" class="view">
+<div class="mh"><canvas id="mCv" class="hcv" aria-label="Rotating pixel crown"></canvas><div class="cin">PIXEL CROWN STUDIOS</div><h1>THE PIXEL CROWN COLLECTION</h1><p>Wear the Vision. Represent the Crown.</p><div class="demo">Development preview: product images are illustrative renderings pending studio photography, prices are sample values, and checkout is not connected to a payment gateway. No orders are processed.</div></div>
+<div class="tools"><input id="ms" type="search" placeholder="Search products" aria-label="Search products"><div class="chips"><button class="chip on" data-cat="All">All</button><button class="chip" data-cat="Apparel">Apparel</button><button class="chip" data-cat="Accessories">Accessories</button><button class="chip" data-cat="Studio Essentials">Studio Essentials</button><button class="chip" data-wo="1" id="wo">♥ Wishlist</button></div></div>
+<div id="mgrid" class="pg"></div>
+</div>
+<div id="prodPage" class="view"></div>
+<div id="dov" hidden></div><aside id="drawer" aria-label="Shopping cart"><div class="dh"><b>Your cart</b><button id="dx" aria-label="Close cart">✕</button></div><div id="dbody"></div></aside>
+
+<footer id="foot"><div class="in">
+<div><img class="cl" alt="Pixel Crown Studios" style="width:200px;display:block"><p style="max-width:300px">Independent creative technology and game development studio.</p></div>
+<div><a href="#top">Home</a><br><a href="#projects">Projects</a><br><a href="#services">Services</a><br><a href="#merch">Merchandise</a><br><a href="#about-us">About Us</a><br><a href="#careers">Careers</a><br><a href="#contact">Contact</a></div>
+<div>Privacy Policy<br>Terms &amp; Conditions<br>© 2026 Pixel Crown Studios</div>
+</div></footer>
+
+<noscript><p style="text-align:center;color:#929292">Pixel Crown Studios. Please enable JavaScript to view the animated crown.</p></noscript>
+<script src="script.js"></script></body></html>
