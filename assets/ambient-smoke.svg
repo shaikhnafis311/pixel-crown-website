@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="warm-smoke" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8f765e" stop-opacity="0" />
+      <stop offset=".22" stop-color="#b9a184" stop-opacity=".24" />
+      <stop offset=".49" stop-color="#f3af4a" stop-opacity=".4" />
+      <stop offset=".76" stop-color="#c38a4b" stop-opacity=".26" />
+      <stop offset="1" stop-color="#756858" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="gold-smoke" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#cb8641" stop-opacity="0" />
+      <stop offset=".38" stop-color="#efb953" stop-opacity=".32" />
+      <stop offset=".62" stop-color="#f7d57b" stop-opacity=".42" />
+      <stop offset="1" stop-color="#b16a2a" stop-opacity="0" />
+    </linearGradient>
+    <filter id="soft-smoke" x="-20%" y="-50%" width="140%" height="200%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".006 .028" numOctaves="2" seed="12" result="turbulence" />
+      <feDisplacementMap in="SourceGraphic" in2="turbulence" scale="48" xChannelSelector="R" yChannelSelector="G" result="drift" />
+      <feGaussianBlur in="drift" stdDeviation="15" />
+    </filter>
+  </defs>
+  <g filter="url(#soft-smoke)" stroke-linecap="round">
+    <path d="M-180 760C70 635 168 816 408 704S742 654 938 755s357-91 560-22 234-7 354-78" stroke="url(#warm-smoke)" stroke-width="122" opacity=".75" />
+    <path d="M-140 845c243-131 362 57 567-49s324-125 522-20 327-74 495-30 253-21 346-94" stroke="url(#gold-smoke)" stroke-width="82" opacity=".7" />
+    <path d="M-190 676c194-88 332 65 494-18s267-62 423 2 265 26 420-46 312-41 503 2" stroke="url(#warm-smoke)" stroke-width="64" opacity=".55" />
+  </g>
+</svg>
