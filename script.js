@@ -70,8 +70,8 @@ else{
 if(!c||!x)return;
 function s(){w=c.width=innerWidth;h=c.height=innerHeight} s(); addEventListener('resize',s);
 for(var i=0;i<70;i++)d.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*1.8+.6,v:Math.random()*.3+.1,a:Math.random()*6});
-for(var j=0;j<12;j++)stars.push({x:.08+((j*37)%84)/100,y:.09+((j*23)%68)/100,r:1.7+(j%3)*.55,a:j*.71,v:.018+(j%4)*.008});
-function t(){x.clearRect(0,0,w,h);d.forEach(function(p){p.y-=p.v;p.a+=.02;if(p.y<-5){p.y=h+5;p.x=Math.random()*w}x.fillStyle='rgba(245,212,119,'+(.15+.35*Math.abs(Math.sin(p.a)))+')';x.fillRect(p.x,p.y,p.r*1.5,p.r*1.5)});stars.forEach(function(p){p.a+=p.v;var pulse=.18+.82*Math.pow((Math.sin(p.a)+1)/2,2.4),r=p.r;x.save();x.translate(p.x*w,p.y*h);x.globalAlpha=pulse;x.shadowColor='#ffd779';x.shadowBlur=18*pulse;x.fillStyle='#ffe7a6';x.beginPath();x.moveTo(0,-r*4);x.quadraticCurveTo(r*.35,-r*.35,r*4,0);x.quadraticCurveTo(r*.35,r*.35,0,r*4);x.quadraticCurveTo(-r*.35,r*.35,-r*4,0);x.quadraticCurveTo(-r*.35,-r*.35,0,-r*4);x.fill();x.beginPath();x.arc(0,0,r*.58,0,Math.PI*2);x.fill();x.restore()});requestAnimationFrame(t)}
+for(var j=0;j<20;j++)stars.push({x:.07+((j*37)%86)/100,y:.08+((j*23)%74)/100,r:1.8+(j%3)*.65,a:j*.71,v:.018+(j%4)*.008});
+function t(){x.clearRect(0,0,w,h);d.forEach(function(p){p.y-=p.v;p.a+=.02;if(p.y<-5){p.y=h+5;p.x=Math.random()*w}x.fillStyle='rgba(245,212,119,'+(.15+.35*Math.abs(Math.sin(p.a)))+')';x.fillRect(p.x,p.y,p.r*1.5,p.r*1.5)});stars.forEach(function(p){p.a+=p.v;var pulse=.12+.88*Math.pow((Math.sin(p.a)+1)/2,1.8),r=p.r;x.save();x.translate(p.x*w,p.y*h);x.globalAlpha=pulse;x.shadowColor='#ffd36c';x.shadowBlur=24*pulse;x.fillStyle='#ffe7a6';x.beginPath();x.moveTo(0,-r*4.5);x.quadraticCurveTo(r*.35,-r*.35,r*4.5,0);x.quadraticCurveTo(r*.35,r*.35,0,r*4.5);x.quadraticCurveTo(-r*.35,r*.35,-r*4.5,0);x.quadraticCurveTo(-r*.35,-r*.35,0,-r*4.5);x.fill();x.beginPath();x.arc(0,0,r*.62,0,Math.PI*2);x.fill();x.restore()});requestAnimationFrame(t)}
 if(!reduce)t()})();
 // Scroll progress, cursor glow, back to top, scroll cue
 (function(){
