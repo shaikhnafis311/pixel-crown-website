@@ -222,7 +222,7 @@ $('cf').addEventListener('submit',function(e){
   $('cerr').textContent=er.join(' ');if(er.length)return;
   $('cok').hidden=false;$('cok').textContent='Thanks, '+n+'. Your details look valid, but this preview is not connected to the secure application backend yet, so nothing has been sent or stored.';f.hidden=true;
 });
-if(window.pcCrown){pcCrown($('navCv'),1.8,null,{dpr:3,k:1.1})}drawCart();route();
+drawCart();route();
 })();
 // Reveal on scroll
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
