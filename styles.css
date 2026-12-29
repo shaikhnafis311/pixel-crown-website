@@ -49,7 +49,7 @@ footer .in{max-width:1200px;margin:auto;display:flex;flex-wrap:wrap;gap:30px;jus
 footer a:hover{color:var(--gold2)}
 .rv{opacity:0;transform:translateY(30px);transition:1s}
 .rv.on{opacity:1;transform:none}
-#intro{position:fixed;inset:0;z-index:100;background:#000;transition:opacity 1s}
+#intro{position:fixed;inset:0;z-index:100;background:transparent;transition:opacity 1s}
 #intro canvas{width:100%;height:100%;display:block}
 #introT{position:absolute;left:0;right:0;bottom:16%;text-align:center;opacity:0;transition:opacity 1.5s;padding:0 5vw}
 #introT b{display:block;font:700 clamp(22px,4.5vw,44px) Cinzel,serif;letter-spacing:.25em;color:var(--gold2)}
