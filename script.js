@@ -175,6 +175,17 @@ function drawProd(){
   h+='<h2 class="rt">Related products</h2><div class="pg">'+rel.map(pcard).join('')+'</div>';
   $('prodPage').innerHTML=h;
 }
+function openImagePreview(source){
+  var overlay=document.createElement('div'),image=document.createElement('img'),close=document.createElement('button');
+  overlay.className='image-viewer';overlay.setAttribute('role','dialog');overlay.setAttribute('aria-modal','true');overlay.setAttribute('aria-label','Product image preview');
+  image.src=source.currentSrc||source.src;image.alt=source.alt;image.className='image-viewer-photo';
+  close.type='button';close.className='image-viewer-close';close.setAttribute('aria-label','Close image preview');close.textContent='\u00D7';
+  overlay.append(image,close);document.body.appendChild(overlay);
+  function dismiss(){overlay.remove();document.removeEventListener('keydown',onKey)}
+  function onKey(event){if(event.key==='Escape')dismiss()}
+  overlay.addEventListener('click',function(event){if(event.target===overlay||event.target===close)dismiss()});
+  document.addEventListener('keydown',onKey);close.focus();
+}
 function route(){
   var h=location.hash.slice(1),v=VW[h]||(h.indexOf('p-')===0?'prod':'home');
   document.body.dataset.v=v;if(v==='merch')ens('mCv');if(v==='about')ens('aCv');
@@ -206,6 +217,8 @@ function openCart(o){$('drawer').classList.toggle('open',o);$('dov').hidden=!o;i
 $('cartBtn').onclick=function(){CO=false;openCart(true)};$('dx').onclick=$('dov').onclick=function(){openCart(false)};
 $('ms').addEventListener('input',function(e){Q=e.target.value.toLowerCase();renderGrid()});
 document.addEventListener('click',function(e){
+  var image=e.target.closest('img.tee-photo');
+  if(image){e.preventDefault();openImagePreview(image);return}
   var t=e.target.closest('[data-w],[data-c],[data-z],[data-s],[data-add],[data-cat],[data-wo],[data-q],[data-rm],[data-co],[data-m]');if(!t||document.body.classList.contains('ed'))return;
   var v=document.body.dataset.v;
   if(t.dataset.w){var i=WISH.indexOf(t.dataset.w);if(i>-1)WISH.splice(i,1);else WISH.push(t.dataset.w);save('pcWish',WISH);v==='prod'?drawProd():renderGrid();return}

@@ -288,6 +288,11 @@ body[data-v]:not([data-v="home"])>section,body[data-v]:not([data-v="home"])>.mq{
 .pt svg,.pbig svg{width:100%;height:100%;display:block}
 .tee-photo{display:block;width:100%;height:100%;object-fit:contain}
 .pbig.tee-photo-stage{display:grid;place-items:center}
+.tee-photo{cursor:zoom-in}
+.image-viewer{position:fixed;inset:0;z-index:500;display:grid;place-items:center;padding:24px;background:rgba(0,0,0,.92);backdrop-filter:blur(8px)}
+.image-viewer-photo{display:block;max-width:min(92vw,1200px);max-height:88vh;object-fit:contain;border-radius:8px;box-shadow:0 20px 80px rgba(0,0,0,.65)}
+.image-viewer-close{position:absolute;top:18px;right:22px;width:48px;height:48px;border:1px solid rgba(255,255,255,.55);border-radius:50%;background:rgba(15,15,15,.8);color:#fff;font-size:32px;line-height:1;cursor:pointer}
+.image-viewer-close:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 .pc h3{font:700 15px Inter,sans-serif;padding:14px 16px 4px}
 .pr{display:flex;justify-content:space-between;align-items:center;padding:0 16px 16px;color:var(--gold2)}
 .hb{background:none;border:0;color:#666;font-size:22px;cursor:pointer}
