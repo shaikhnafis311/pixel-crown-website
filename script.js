@@ -62,7 +62,7 @@ if(seen||reduce){intro.remove()}
 else{
   stop=crown(document.getElementById('introCv'),4.5,function(){
     document.getElementById('introT').style.opacity=1;setTimeout(end,2600);
-  });
+  },{k:.68});
   document.getElementById('skip').onclick=end;
 }
 // Ambient gold dust and softly pulsing four-point stars
