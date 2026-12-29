@@ -104,7 +104,7 @@ var PR=[['tee-black','Essential Black T-Shirt','Apparel',1499,'Premium heavyweig
 ['tee-over','Premium Hoodie','Apparel',3499,'A premium heavyweight hoodie featuring the Pixel Crown design on the chest and back.',['Black'],1,'hoodie'],
 ['hoodie','Premium Hoodie (White)','Apparel',3499,'A white premium hoodie featuring the Pixel Crown design on the chest and back.',['White'],1,'hoodie'],
 ['jacket','Zip-up Jacket','Apparel',3999,'A zip-up jacket with understated Pixel Crown branding.',['Black'],1,'hoodie'],
-['cap','Pixel Crown Cap','Accessories',899,'A cap with the Pixel Crown logo.',['Black'],0,'box'],
+['cap','Pixel Crown Cap','Accessories',899,'A cap with the Pixel Crown logo.',['Black','White'],0,'box'],
 ['tote','Tote Bag','Accessories',799,'A tote bag with the Pixel Crown logo.',['Black'],0,'box'],
 ['case','Phone Case','Accessories',699,'A phone case with the Pixel Crown logo. Choose your model.',['Black'],0,'box',['iPhone 13','iPhone 14','iPhone 15','iPhone 16']],
 ['stickers','Stickers','Accessories',199,'A Pixel Crown sticker set.',['Black'],0,'box'],
@@ -123,7 +123,7 @@ function art(p,c,back){
   if(p.id==='hoodie')return '<img class="tee-photo" src="assets/essential-hoodie.jpg" alt="Premium Hoodie in white, front and back">';
   if(p.id==='tee-over')return '<img class="tee-photo" src="assets/premium-hoodie-black.jpg" alt="Premium Hoodie in black, front and back">';
   if(p.id==='jacket')return '<img class="tee-photo" src="assets/zip-up-jacket.jpg" alt="Zip-up Jacket, front and back">';
-  if(p.id==='cap')return '<img class="tee-photo" src="assets/pixel-crown-cap.jpg" alt="Pixel Crown cap, front and back">';
+  if(p.id==='cap')return '<img class="tee-photo" src="assets/pixel-crown-cap-'+(c==='White'?'white':'black')+'.jpg" alt="Pixel Crown '+c.toLowerCase()+' cap, front and back">';
   var a=CL[c]||CL.Black,E=c==='White'?'#b8b8b8':'#3c3c3c',F='fill="url(#f'+c+')" stroke="'+E+'"',s=p.id,fold='fill="#000" opacity=".1"',
   h='<svg viewBox="0 0 200 200" role="img" aria-label="'+p.n+'"><defs><linearGradient id="f'+c+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+a[0]+'"/><stop offset=".55" stop-color="'+a[1]+'"/><stop offset="1" stop-color="'+a[2]+'"/></linearGradient></defs><ellipse cx="100" cy="191" rx="64" ry="5" fill="#000" opacity=".45"/>';
   if(p.sh==='tee'){
