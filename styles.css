@@ -49,14 +49,14 @@ footer .in{max-width:1200px;margin:auto;display:flex;flex-wrap:wrap;gap:30px;jus
 footer a:hover{color:var(--gold2)}
 .rv{opacity:0;transform:translateY(30px);transition:1s}
 .rv.on{opacity:1;transform:none}
-#intro{position:fixed;inset:0;z-index:100;background:transparent;transition:opacity 1s}
-#intro canvas{width:100%;height:100%;display:block}
-#introT{position:absolute;left:0;right:0;bottom:16%;text-align:center;opacity:0;transition:opacity 1.5s;padding:0 5vw}
+#intro{position:fixed;inset:0;z-index:100;background:radial-gradient(ellipse 44vw 54vh at 50% 46%,rgba(255,184,54,.3),transparent 70%),radial-gradient(ellipse 90vw 68vh at 50% 72%,rgba(139,58,8,.37),transparent 72%),radial-gradient(ellipse 65vw 52vh at 18% 20%,rgba(117,48,7,.32),transparent 75%),linear-gradient(180deg,#120a05 0%,#291104 34%,#1d0d04 70%,#080807 100%);transition:opacity 1s}
+#intro canvas{position:relative;z-index:1;width:100%;height:100%;display:block}
+#introT{position:absolute;z-index:2;left:0;right:0;bottom:16%;text-align:center;opacity:0;transition:opacity 1.5s;padding:0 5vw}
 #introT b{display:block;font:700 clamp(22px,4.5vw,44px) Cinzel,serif;letter-spacing:.25em;color:var(--gold2)}
-#skip{position:absolute;right:5vw;top:calc(20px + env(safe-area-inset-top,0px));background:none;border:1px solid #555;color:var(--mute);padding:8px 16px;cursor:pointer;font:13px Inter,sans-serif}
+#skip{position:absolute;z-index:2;right:5vw;top:calc(20px + env(safe-area-inset-top,0px));background:none;border:1px solid #555;color:var(--mute);padding:8px 16px;cursor:pointer;font:13px Inter,sans-serif}
 #skip:hover{color:var(--gold2);border-color:var(--gold)}
 body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse 44vw 54vh at 50% 46%,rgba(255,184,54,.3),transparent 70%),radial-gradient(ellipse 90vw 68vh at 50% 72%,rgba(139,58,8,.37),transparent 72%),radial-gradient(ellipse 65vw 52vh at 18% 20%,rgba(117,48,7,.32),transparent 75%),linear-gradient(180deg,#120a05 0%,#291104 34%,#1d0d04 70%,#080807 100%)}
-body::after{content:"";position:fixed;inset:-14%;z-index:0;pointer-events:none;opacity:.86;mix-blend-mode:screen;background:url("assets/ambient-smoke.svg") center 72%/cover no-repeat,radial-gradient(ellipse 52vw 12vh at 8% 69%,rgba(177,163,145,.3),transparent 78%),radial-gradient(ellipse 62vw 14vh at 48% 77%,rgba(207,132,48,.28),transparent 78%),radial-gradient(ellipse 50vw 12vh at 93% 68%,rgba(171,157,137,.26),transparent 80%),radial-gradient(ellipse 48vw 13vh at 30% 88%,rgba(131,119,101,.26),transparent 78%),radial-gradient(ellipse 52vw 14vh at 74% 91%,rgba(235,163,52,.22),transparent 80%);animation:smoke-drift 24s ease-in-out infinite alternate}
+body::after,#intro::before{content:"";position:fixed;inset:-14%;z-index:0;pointer-events:none;opacity:.86;mix-blend-mode:screen;background:url("assets/ambient-smoke.svg") center 72%/cover no-repeat,radial-gradient(ellipse 52vw 12vh at 8% 69%,rgba(177,163,145,.3),transparent 78%),radial-gradient(ellipse 62vw 14vh at 48% 77%,rgba(207,132,48,.28),transparent 78%),radial-gradient(ellipse 50vw 12vh at 93% 68%,rgba(171,157,137,.26),transparent 80%),radial-gradient(ellipse 48vw 13vh at 30% 88%,rgba(131,119,101,.26),transparent 78%),radial-gradient(ellipse 52vw 14vh at 74% 91%,rgba(235,163,52,.22),transparent 80%);animation:smoke-drift 24s ease-in-out infinite alternate}
 @keyframes smoke-drift{0%{transform:translate3d(-3%,2%,0) scale(1);opacity:.58}50%{opacity:.78}100%{transform:translate3d(3%,-2%,0) scale(1.1);opacity:.64}}
 #dust{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
 section,footer,.mq{position:relative;z-index:1}
@@ -79,7 +79,7 @@ h2::after{content:"";display:block;width:64px;height:3px;margin-top:16px;backgro
 .mq i{font-style:normal;margin:0 28px;color:var(--gold2);-webkit-text-stroke:0;vertical-align:middle}
 @keyframes mq{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
 .thumb{box-shadow:inset 0 0 90px rgba(214,164,59,.18);text-shadow:0 0 40px var(--gold2)}
-@media(prefers-reduced-motion:reduce){.mq div,.btn.p::after,.hero h1 span,body::after{animation:none}}
+@media(prefers-reduced-motion:reduce){.mq div,.btn.p::after,.hero h1 span,body::after,#intro::before{animation:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{transition:none;opacity:1;transform:none}}
 .lg img{height:38px;display:block}.heroLogo{width:min(460px,92%);display:block;margin-bottom:8px;filter:drop-shadow(0 0 24px rgba(214,164,59,.35))}#introT img{width:min(560px,80vw)}
 @media(max-width:760px){.thumb{aspect-ratio:1218/478;min-height:0}}
