@@ -81,7 +81,7 @@ h2::after{content:"";display:block;width:64px;height:3px;margin-top:16px;backgro
 .thumb{box-shadow:inset 0 0 90px rgba(214,164,59,.18);text-shadow:0 0 40px var(--gold2)}
 @media(prefers-reduced-motion:reduce){.mq div,.btn.p::after,.hero h1 span,body::after,#intro::before{animation:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{transition:none;opacity:1;transform:none}}
-.lg img{height:38px;display:block}.hero-lockup{width:min(600px,92%);display:flex;align-items:center;gap:4px;margin-bottom:8px;filter:drop-shadow(0 0 24px rgba(214,164,59,.35))}#brandCrownCv{width:34%;flex:0 0 34%;aspect-ratio:66/39;height:auto}.heroLogo{width:auto;min-width:0;flex:1;display:block}#introT img{width:min(560px,80vw)}
+.lg img{height:38px;display:block}.heroLogo{width:min(460px,92%);display:block;margin-bottom:8px;filter:drop-shadow(0 0 24px rgba(214,164,59,.35))}#introT img{width:min(560px,80vw)}
 @media(max-width:760px){.thumb{aspect-ratio:1218/478;min-height:0}}
 .proj+.proj{margin-top:20px}
 .proj.alt{grid-template-columns:1fr minmax(280px,420px)}
@@ -396,7 +396,7 @@ body[data-v="merch"] #foot,body[data-v="prod"] #foot{background:#0b0b0b}
   nav .links a.act::after{display:none}
   section{padding:68px 20px}
   .hero{min-height:100svh;min-height:100dvh;grid-template-columns:minmax(0,1fr);gap:4px;padding:98px 20px 58px;align-content:center}
-  .hero-lockup{width:min(600px,100%);margin-inline:auto}
+  .heroLogo{width:min(320px,84%);margin-inline:auto}
   .hero h1{font-size:clamp(28px,7.5vw,42px);line-height:1.12;margin:12px 0}
   .hero p{font-size:15px;line-height:1.65}
   #heroCv{width:min(100%,240px);height:auto;aspect-ratio:1;max-height:240px;margin:0 auto}
