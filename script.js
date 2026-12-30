@@ -17,7 +17,7 @@ function crown(cv,dur,onDone,o){
   var P=targets().map(function(t){return{t:t,c:t[3],s:[(Math.random()-.5)*6,(Math.random()-.5)*6,(Math.random()-.5)*6],d:Math.random()*.35}});
   var prog=reduce||staticPose?1:0,ang=staticPose?.38:0,tx=0,ty=staticPose?-.12:0,mx=0,my=0,last=performance.now(),done=false;
   function size(){var r=cv.getBoundingClientRect();W=cv.width=r.width*dpr;H=cv.height=r.height*dpr}
-  function resize(){size();if(staticPose)frame0(performance.now())}
+  function resize(){size();if(staticPose)frame(performance.now())}
   size();addEventListener('resize',resize);
   function mv(e){var r=cv.getBoundingClientRect();if(!r.width||!r.height)return;mx=Math.max(-1,Math.min(1,((e.clientX-r.left)/r.width-.5)*2));my=Math.max(-1,Math.min(1,((e.clientY-r.top)/r.height-.5)*2))}
   if(!staticPose)addEventListener('pointermove',mv);
@@ -46,7 +46,7 @@ function crown(cv,dur,onDone,o){
     ctx.globalAlpha=1;
     if(!staticPose)requestAnimationFrame(frame);
   }
-  if(staticPose)frame0(performance.now());else requestAnimationFrame(frame);
+  if(staticPose)requestAnimationFrame(function(now){frame(now)});else requestAnimationFrame(frame);
   return function(){alive=false;removeEventListener('resize',resize);if(!staticPose)removeEventListener('pointermove',mv)};
 }
 window.pcCrown=crown;
