@@ -111,7 +111,7 @@ var PR=[['tee-black','Essential Black T-Shirt','Apparel',1499,'Premium heavyweig
 ['case','Phone Case','Accessories',699,'A phone case with the Pixel Crown logo. Choose your model.',['Black'],0,'box',['iPhone 13','iPhone 14','iPhone 15','iPhone 16']],
 ['stickers','Stickers','Accessories',199,'A Pixel Crown sticker set.',['Black'],0,'box'],
 ['pins','Collectible Pins','Accessories',349,'Collectible Pixel Crown pins.',['Gold'],0,'box'],
-['mug','Coffee Mug','Studio Essentials',499,'A Pixel Crown coffee mug.',['Black'],0,'box'],
+['mug','Coffee Mug','Studio Essentials',699,'A Pixel Crown coffee mug available in black and white.',['Black','White'],0,'box'],
 ['notebook','Notebook','Studio Essentials',599,'A Pixel Crown notebook.',['Black'],0,'box'],
 ['deskmat','Gaming Desk Mat','Studio Essentials',1799,'A Pixel Crown gaming desk mat.',['Black'],0,'box'],
 ['mousepad','Mousepad','Studio Essentials',799,'A Pixel Crown mousepad.',['Black'],0,'box']
@@ -127,6 +127,7 @@ function art(p,c,back){
   if(p.id==='jacket')return '<img class="tee-photo" src="assets/zip-up-jacket.jpg" alt="Zip-up Jacket, front and back">';
   if(p.id==='cap')return '<img class="tee-photo" src="assets/pixel-crown-cap-'+(c==='White'?'white':'black')+'.jpg" alt="Pixel Crown '+c.toLowerCase()+' cap, front and back">';
   if(p.id==='tote')return '<img class="tee-photo" src="assets/pixel-crown-tote-'+(c==='White'?'white':'black')+'.jpg" alt="Pixel Crown '+c.toLowerCase()+' tote bag">';
+  if(p.id==='mug')return '<img class="tee-photo" src="assets/coffee-mug-'+(c==='White'?'white':'black')+'.jpeg" alt="Pixel Crown '+c.toLowerCase()+' coffee mug">';
   var a=CL[c]||CL.Black,E=c==='White'?'#b8b8b8':'#3c3c3c',F='fill="url(#f'+c+')" stroke="'+E+'"',s=p.id,fold='fill="#000" opacity=".1"',
   h='<svg viewBox="0 0 200 200" role="img" aria-label="'+p.n+'"><defs><linearGradient id="f'+c+'" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="'+a[0]+'"/><stop offset=".55" stop-color="'+a[1]+'"/><stop offset="1" stop-color="'+a[2]+'"/></linearGradient></defs><ellipse cx="100" cy="191" rx="64" ry="5" fill="#000" opacity=".45"/>';
   if(p.sh==='tee'){
@@ -159,7 +160,7 @@ function art(p,c,back){
   }
   return h+'</svg>';
 }
-function pcard(p){var c=p.col[0],photo=p.id==='tee-white'||p.id==='tee-black'||p.id==='hoodie'||p.id==='tee-over'||p.id==='jacket'||p.id==='cap'||p.id==='tote';return '<div class="pc"><a class="pa" href="#p-'+p.id+'"><div class="pt"><div class="ft">'+art(p,c,0)+'</div>'+(photo?'':'<div class="bk">'+art(p,c,1)+'</div>')+'</div><span class="cat">'+p.c+'</span><h3>'+p.n+'</h3></a><div class="pr"><span>'+money(p.p)+'</span><button class="hb'+(WISH.indexOf(p.id)>-1?' on':'')+'" data-w="'+p.id+'" aria-label="Toggle wishlist">\u2665</button></div></div>'}
+function pcard(p){var c=p.col[0],photo=p.id==='tee-white'||p.id==='tee-black'||p.id==='hoodie'||p.id==='tee-over'||p.id==='jacket'||p.id==='cap'||p.id==='tote'||p.id==='mug';return '<div class="pc"><a class="pa" href="#p-'+p.id+'"><div class="pt"><div class="ft">'+art(p,c,0)+'</div>'+(photo?'':'<div class="bk">'+art(p,c,1)+'</div>')+'</div><span class="cat">'+p.c+'</span><h3>'+p.n+'</h3></a><div class="pr"><span>'+money(p.p)+'</span><button class="hb'+(WISH.indexOf(p.id)>-1?' on':'')+'" data-w="'+p.id+'" aria-label="Toggle wishlist">\u2665</button></div></div>'}
 function renderGrid(){
   var L=PR.filter(function(p){return(CAT==='All'||p.c===CAT)&&(!WO||WISH.indexOf(p.id)>-1)&&p.n.toLowerCase().indexOf(Q)>-1});
   $('mgrid').innerHTML=L.length?L.map(pcard).join(''):'<p class="nf">No products match.</p>';
@@ -167,7 +168,7 @@ function renderGrid(){
 }
 function drawProd(){
   var p=byId(SEL.id),rel=PR.filter(function(x){return x.c===p.c&&x.id!==p.id}).slice(0,4),h='';
-  var teePhoto=p.id==='tee-white'||p.id==='tee-black',productPhoto=teePhoto||p.id==='hoodie'||p.id==='tee-over'||p.id==='jacket'||p.id==='cap'||p.id==='tote';
+  var teePhoto=p.id==='tee-white'||p.id==='tee-black',productPhoto=teePhoto||p.id==='hoodie'||p.id==='tee-over'||p.id==='jacket'||p.id==='cap'||p.id==='tote'||p.id==='mug';
   h+='<a class="back" href="#merch">\u2190 Back to the collection</a><div class="pd"><div><div class="pbig'+(productPhoto?' tee-photo-stage':'')+'">'+art(p,SEL.col,SEL.side)+'</div>'+(productPhoto?'':'<div class="thr"><button data-s="0" class="'+(SEL.side?'':'on')+'">Front</button><button data-s="1" class="'+(SEL.side?'on':'')+'">Back</button></div>')+'</div><div>';
   h+='<div class="cin">'+p.c.toUpperCase()+'</div><h1>'+p.n+'</h1><div class="pp">'+money(p.p)+'</div><p class="pds">'+p.d+'</p>';
   h+='<div class="opt"><b>Colour</b>'+p.col.map(function(c){return p.col.length>1?'<button data-c="'+c+'" class="'+(c===SEL.col?'on':'')+'">'+c+'</button>':'<span>'+c+'</span>'}).join('')+'</div>';
