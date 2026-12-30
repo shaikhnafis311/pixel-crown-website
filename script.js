@@ -104,7 +104,7 @@ var COL={Black:'#151515',White:'#ececec',Gold:'#2a210c'};
 var PR=[['tee-black','Essential Black T-Shirt','Apparel',1499,'Premium heavyweight fabric with a small embroidered gold Pixel Crown logo on the chest. Minimal and sophisticated.',['Black'],1,'tee'],
 ['tee-white','Essential White T-Shirt','Apparel',1499,'White studio tee with a small chest crown, sleeve branding and a bold Pixel Crown graphic on the back.',['White'],1,'tee'],
 ['tee-over','Premium Hoodie','Apparel',3499,'A premium heavyweight hoodie featuring the Pixel Crown design on the chest and back.',['Black'],1,'hoodie'],
-['hoodie','Premium Hoodie (White)','Apparel',3499,'A white premium hoodie featuring the Pixel Crown design on the chest and back.',['White'],1,'hoodie'],
+['hoodie','Premium Hoodie (White)','Apparel',1999,'A white premium hoodie featuring the Pixel Crown design on the chest and back.',['White'],1,'hoodie'],
 ['jacket','Zip-up Jacket','Apparel',3999,'A zip-up jacket with understated Pixel Crown branding.',['Black'],1,'hoodie'],
 ['cap','Pixel Crown Cap','Accessories',899,'A cap with the Pixel Crown logo.',['Black','White'],0,'box'],
 ['tote','Tote Bag','Accessories',799,'A Pixel Crown tote bag available in black and white.',['Black','White'],0,'box'],
@@ -122,7 +122,7 @@ var CL={Black:['#2c2c2c','#161616','#080808'],White:['#ffffff','#ececec','#c4c4c
 function lgo(c,x,y,w){return '<image href="'+LOGO+'" x="'+x+'" y="'+y+'" width="'+w+'" height="'+(w*.6)+'" style="'+(c==='White'?'filter:brightness(0)':'filter:drop-shadow(0 0 1.2px rgba(245,212,119,.8))')+'"/>'}
 function art(p,c,back){
   if(p.id==='tee-white'||p.id==='tee-black')return '<img class="tee-photo" src="assets/essential-'+(p.id==='tee-black'?'black':'white')+'-tshirt.jpg" alt="'+p.n+', front and back">';
-  if(p.id==='hoodie')return '<img class="tee-photo" src="assets/essential-hoodie.jpg" alt="Premium Hoodie in white, front and back">';
+  if(p.id==='hoodie')return '<img class="tee-photo" src="assets/premium-hoodie-white.jpeg" alt="Premium Hoodie in white, front and back">';
   if(p.id==='tee-over')return '<img class="tee-photo" src="assets/premium-hoodie-black.jpg" alt="Premium Hoodie in black, front and back">';
   if(p.id==='jacket')return '<img class="tee-photo" src="assets/zip-up-jacket.jpg" alt="Zip-up Jacket, front and back">';
   if(p.id==='cap')return '<img class="tee-photo" src="assets/pixel-crown-cap-'+(c==='White'?'white':'black')+'.jpg" alt="Pixel Crown '+c.toLowerCase()+' cap, front and back">';
