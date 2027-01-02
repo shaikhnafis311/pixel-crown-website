@@ -367,6 +367,8 @@ body[data-v]:not([data-v="home"])>section,body[data-v]:not([data-v="home"])>.mq{
 .sum{padding-top:14px;display:grid;gap:6px;font-size:14px}
 .sum div{display:flex;justify-content:space-between}
 .sum .tot{font:700 18px 'Space Grotesk',sans-serif;color:var(--gold2)}
+.sum .tot span:first-child{color:#fff4cf;text-shadow:0 1px 8px rgba(245,212,119,.28)}
+.sum .tot span:last-child{color:#f5d477;text-shadow:0 1px 10px rgba(245,212,119,.45)}
 .cn{border:1px solid rgba(214,164,59,.5);background:rgba(214,164,59,.08);color:var(--gold2);padding:12px;font-size:13px;border-radius:6px;margin:14px 0}
 #dbody input{margin-bottom:10px}
 .checkout-form{display:grid;gap:12px;margin:20px 0 8px}
