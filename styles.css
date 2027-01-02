@@ -341,7 +341,8 @@ body[data-v]:not([data-v="home"])>section,body[data-v]:not([data-v="home"])>.mq{
 .secure-checkout div{display:grid;gap:3px}
 .secure-checkout small{color:#756d60;line-height:1.35}
 .order-secondary-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
-.order-secondary-actions .btn{min-height:42px;padding:10px 12px;font-size:11px}
+.order-secondary-actions .btn{min-height:42px;padding:10px 12px;border:1px solid #d69a15;border-radius:999px;background:linear-gradient(105deg,#d69a15,#f4ca55,#f8d86a,#dba31d);box-shadow:0 5px 15px rgba(159,106,5,.22),inset 0 1px rgba(255,255,255,.55);color:#33230b;font-size:11px;font-weight:700}
+.order-secondary-actions .btn:hover{border-color:#f4ca55;box-shadow:0 7px 20px rgba(159,106,5,.34),0 0 14px rgba(245,212,119,.38);transform:translateY(-1px)}
 .order-right{background:#fff;border:1px solid #e2ddd3;border-radius:16px;padding:20px;box-shadow:0 10px 30px rgba(42,35,22,.07)}
 #drawer.order-mode .checkout-form{margin:0;gap:14px}
 #drawer.order-mode .checkout-form>label,#drawer.order-mode .address-row label{color:#3a3630}
