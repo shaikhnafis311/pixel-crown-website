@@ -178,7 +178,7 @@ function drawProd(){
   h+='<div class="opt"><b>Colour</b>'+p.col.map(function(c){return p.col.length>1?'<button data-c="'+c+'" class="'+(c===SEL.col?'on':'')+'">'+c+'</button>':'<span>'+c+'</span>'}).join('')+'</div>';
   if(p.sz)h+='<div class="opt"><b>Size</b>'+['XS','S','M','L','XL','XXL'].map(function(s){return '<button data-z="'+s+'" class="'+(s===SEL.sz?'on':'')+'">'+s+'</button>'}).join('')+'</div>';
   if(p.mod)h+='<div class="opt"><b>Model</b>'+p.mod.map(function(m){return '<button data-m="'+m+'" class="'+(m===SEL.mod?'on':'')+'">'+m+'</button>'}).join('')+'</div>';
-  h+='<div class="opt"><b>Availability</b><span>In stock (sample data)</span></div><div class="btns"><button class="btn p" data-add="1">Add to Cart</button><button class="btn" data-w="'+p.id+'">'+(WISH.indexOf(p.id)>-1?'\u2665 In wishlist':'\u2661 Wishlist')+'</button></div></div></div>';
+  h+='<div class="opt"><b>Availability</b><span>In stock (sample data)</span></div><div class="btns"><button class="btn p" data-add="1"><span class="btn-label">Add to Cart</span></button><button class="btn" data-w="'+p.id+'">'+(WISH.indexOf(p.id)>-1?'\u2665 In wishlist':'\u2661 Wishlist')+'</button></div></div></div>';
   h+='<h2 class="rt">Related products</h2><div class="pg">'+rel.map(pcard).join('')+'</div>';
   $('prodPage').innerHTML=h;
 }
